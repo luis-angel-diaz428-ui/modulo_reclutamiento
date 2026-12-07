@@ -1,0 +1,236 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CRC Transporte y Logística S.A.S. — Portal Corporativo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="js/tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@600;700;800&amp;family=Radio+Canada+Big:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-surface text-on-surface font-body">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-30 bg-surface-container-lowest border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between gap-6">
+        <a href="index.html" class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded bg-surface-container-lowest border border-outline-variant p-1 flex items-center justify-center shrink-0">
+            <img src="assets/img/logo-crc.png" alt="Logo CRC Transporte y Logística S.A.S." class="w-full h-full object-contain">
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-primary leading-none" data-design-text-token="title-md">CRC</span>
+            <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Transporte y Logística S.A.S.</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-8">
+          <a href="#modulos" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Módulos</span>
+          </a>
+          <a href="#sedes" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Sedes</span>
+          </a>
+          <a href="#vacantes" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Vacantes abiertas</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="pages/dashboard.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 bg-primary text-on-primary px-5 py-2.5 rounded font-label text-label-lg hover:bg-secondary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">login</span>
+            <span data-design-text-token="label-lg">Ir al portal</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Hero Section -->
+      <section class="bg-surface-container-lowest border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-6 py-12 lg:py-16 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-6 flex flex-col gap-6">
+            <div class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container">
+              <span class="w-2 h-2 rounded-full bg-verde-principal"></span>
+              <span class="font-label text-label-md" data-design-text-token="label-md">Plataforma integral de talento y operaciones</span>
+            </div>
+
+            <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+              Conectamos logística confiable con el mejor talento del país
+            </h1>
+
+            <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              Sistema corporativo de CRC Transporte y Logística S.A.S. para administrar vacantes, postulaciones de candidatos, sedes operativas y control de usuarios en tiempo real.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="pages/dashboard.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 bg-primary text-on-primary px-5 py-2.5 rounded font-label text-label-lg hover:bg-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Ingresar al portal</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="#vacantes" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 bg-surface-container-lowest text-on-surface border border-outline-variant px-6 py-3 rounded font-label text-label-lg hover:bg-surface-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Ver vacantes disponibles</span>
+              </a>
+            </div>
+
+            <div class="grid grid-cols-3 gap-6 pt-6 border-t border-outline-variant">
+              <div>
+                <p class="font-headline text-headline-md text-primary tabular-nums" data-design-text-token="headline-md">4</p>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Sedes activas</p>
+              </div>
+              <div>
+                <p class="font-headline text-headline-md text-secondary tabular-nums" data-design-text-token="headline-md">48</p>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Usuarios en red</p>
+              </div>
+              <div>
+                <p class="font-headline text-headline-md text-tertiary tabular-nums" data-design-text-token="headline-md">98%</p>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Cobertura nacional</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="rounded-lg overflow-hidden border border-outline-variant shadow-sm bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCRE0xX3sFh5mFkoSLi7HjDZif_hVK_TsaPzK0mkk6vVt284AssujnLdGD6725dLsQD3ZcILdWRdG6sZO6IYRRncWionj3H_sTG_6IbekNLpSu0iI2E18jSZJQCBG_aV8pxlT-eJC-GmffHhmuQ-daq9N7jYSoFudQgk5FHxPGXoHPzDPtNLDIi099zBxAQzyKlwLdlBfKvk0iJ1ciWai64-rP5tTDFwgr9v7TXlh1WgHqvbSH0XnV6CMYDq30" alt="Flota y centro de distribución de CRC Transporte y Logística S.A.S." class="w-full h-80 lg:h-96 object-cover">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Highlighted ER Modules Section -->
+      <section id="modulos" class="py-14">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col gap-8">
+          <div class="flex flex-col gap-2 max-w-2xl">
+            <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Módulos principales del sistema</h2>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              Arquitectura centralizada basada en los módulos clave de reclutamiento, sedes y gestión de usuarios.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-6 flex flex-col gap-3">
+              <div class="w-10 h-10 rounded bg-secondary-container text-secondary flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">work</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Vacantes</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Publicación, requisitos, vigencia de fechas y control de estado abierto, en proceso o cerrado.
+              </p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-6 flex flex-col gap-3">
+              <div class="w-10 h-10 rounded bg-tertiary-container text-on-tertiary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person_search</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Postulaciones</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Registro de candidatos por vacante, seguimiento de etapas y programación de entrevistas.
+              </p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-6 flex flex-col gap-3">
+              <div class="w-10 h-10 rounded bg-primary-container text-on-primary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">location_city</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Sedes</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Administración de centros operativos por ciudad, dirección, correo y responsable asignado.
+              </p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-6 flex flex-col gap-3">
+              <div class="w-10 h-10 rounded bg-secondary-container text-secondary flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">manage_accounts</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Usuarios y Roles</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Control de acceso institucional por tipo de documento, rol operativo y estado activo.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sedes & Open Vacancies Preview -->
+      <section id="vacantes" class="py-14 bg-surface-container-lowest border-t border-outline-variant">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-10">
+          <div class="lg:col-span-7 flex flex-col gap-6">
+            <div class="flex items-center justify-between gap-4">
+              <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Convocatorias vigentes</h2>
+              <a href="pages/dashboard.html" class="font-label text-label-lg text-secondary hover:text-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Gestionar en dashboard</span>
+              </a>
+            </div>
+
+            <div class="flex flex-col gap-4">
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-low border border-outline-variant rounded-md p-5 flex items-center justify-between gap-4">
+                <div class="flex flex-col gap-1">
+                  <div class="flex items-center gap-2">
+                    <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Auxiliar Contable</h3>
+                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-tertiary-container text-on-tertiary-container font-label text-label-md" data-design-text-token="label-md">abierta</span>
+                  </div>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Finanzas · Sede Bogotá Principal · 1 vacante</p>
+                </div>
+                <a href="pages/reclutamiento.html" class="shrink-0 px-4 py-2 rounded bg-primary text-on-primary font-label text-label-md hover:bg-secondary transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Postularse</span>
+                </a>
+              </article>
+
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-low border border-outline-variant rounded-md p-5 flex items-center justify-between gap-4">
+                <div class="flex flex-col gap-1">
+                  <div class="flex items-center gap-2">
+                    <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Analista de Soporte Técnico</h3>
+                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-md" data-design-text-token="label-md">en proceso</span>
+                  </div>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Tecnología · Sede Medellín Norte · 2 vacantes</p>
+                </div>
+                <a href="pages/reclutamiento.html" class="shrink-0 px-4 py-2 rounded bg-primary text-on-primary font-label text-label-md hover:bg-secondary transition-colors duration-state-change">
+                  <span data-design-text-token="label-md">Postularse</span>
+                </a>
+              </article>
+            </div>
+          </div>
+
+          <div id="sedes" class="lg:col-span-5 flex flex-col gap-6">
+            <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Cobertura por sedes</h2>
+            <div class="bg-surface-container-low border border-outline-variant rounded-md divide-y divide-outline-variant">
+              <div class="p-4 flex items-center justify-between gap-4">
+                <div>
+                  <p class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Bogotá Principal</p>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Calle 13 # 68-40 · Zona Industrial</p>
+                </div>
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-tertiary-container text-on-tertiary-container font-label text-label-md" data-design-text-token="label-md">Activa</span>
+              </div>
+              <div class="p-4 flex items-center justify-between gap-4">
+                <div>
+                  <p class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Medellín Norte</p>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Autopista Norte Km 4 · Bello</p>
+                </div>
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-tertiary-container text-on-tertiary-container font-label text-label-md" data-design-text-token="label-md">Activa</span>
+              </div>
+              <div class="p-4 flex items-center justify-between gap-4">
+                <div>
+                  <p class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Cali Yumbo</p>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Parque Logístico del Valle</p>
+                </div>
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-tertiary-container text-on-tertiary-container font-label text-label-md" data-design-text-token="label-md">Activa</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-primary text-on-primary py-8">
+      <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="font-body text-body-sm text-on-primary" data-design-text-token="body-sm">
+          © 2026 CRC Transporte y Logística S.A.S. Todos los derechos reservados.
+        </p>
+        <p class="font-body text-body-sm text-primary-container" data-design-text-token="body-sm">
+          Portal de Gestión de Talento, Sedes y Operaciones
+        </p>
+      </div>
+    </footer>
+  </div>
+
+
+</body></html>

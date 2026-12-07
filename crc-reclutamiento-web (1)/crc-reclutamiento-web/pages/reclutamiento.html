@@ -1,0 +1,308 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reclutamiento — CRC Transporte y Logística S.A.S.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="../js/tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@600;700;800&amp;family=Radio+Canada+Big:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body class="bg-surface text-on-surface font-body">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Shared App Shell Sidebar (identical to Dashboard) -->
+    <aside class="w-full lg:w-60 bg-primary text-on-primary shrink-0 flex flex-col justify-between lg:min-h-[1024px]" data-stitch-vh="lg:min-h-[1024px]===lg:min-h-screen">
+      <div class="p-4 flex flex-col gap-6">
+        <!-- Brand Header -->
+        <div class="flex items-center gap-3 px-2 py-1">
+          <div class="w-10 h-10 rounded bg-surface-container-lowest p-1 flex items-center justify-center shrink-0">
+            <img src="../assets/img/logo-crc.png" alt="Logo CRC" class="w-full h-full object-contain">
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-on-primary leading-tight" data-design-text-token="title-md">CRC</span>
+            <span class="font-body text-body-sm text-primary-container leading-tight" data-design-text-token="body-sm">Transporte y Logística S.A.S.</span>
+          </div>
+        </div>
+
+        <!-- Primary Navigation -->
+        <nav aria-label="Menú principal" class="flex flex-col gap-1">
+          <a href="dashboard.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-primary-container hover:bg-secondary/60 hover:text-on-primary font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">grid_view</span>
+            <span data-design-text-token="label-lg">Inicio</span>
+          </a>
+          <a href="dashboard.html#usuarios" class="flex items-center gap-3 px-3 py-2.5 rounded text-primary-container hover:bg-secondary/60 hover:text-on-primary font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">group</span>
+            <span data-design-text-token="label-lg">Empleados</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-primary-container hover:bg-secondary/60 hover:text-on-primary font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">schedule</span>
+            <span data-design-text-token="label-lg">Asistencia</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-primary-container hover:bg-secondary/60 hover:text-on-primary font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">bar_chart</span>
+            <span data-design-text-token="label-lg">Reportes</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-primary-container hover:bg-secondary/60 hover:text-on-primary font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">receipt_long</span>
+            <span data-design-text-token="label-lg">Pre-Nómina</span>
+          </a>
+          <a href="reclutamiento.html" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded bg-secondary text-on-secondary font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">work</span>
+            <span data-design-text-token="label-lg">Reclutamiento</span>
+          </a>
+          <a href="dashboard.html#usuarios" class="flex items-center gap-3 px-3 py-2.5 rounded text-primary-container hover:bg-secondary/60 hover:text-on-primary font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">verified_user</span>
+            <span data-design-text-token="label-lg">Roles y Usuarios</span>
+          </a>
+          <a href="#" class="flex items-center gap-3 px-3 py-2.5 rounded text-primary-container hover:bg-secondary/60 hover:text-on-primary font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">account_circle</span>
+            <span data-design-text-token="label-lg">Perfil</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-4 border-t border-secondary flex items-center justify-between gap-2">
+        <span class="font-body text-body-sm text-primary-container" data-design-text-token="body-sm">Portal Corporativo · CRC</span>
+        <a href="../index.html" aria-label="Volver al inicio" class="p-1.5 rounded hover:bg-secondary text-primary-container hover:text-on-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 p-6 lg:p-8 flex flex-col gap-6">
+      <header class="flex flex-col gap-1">
+        <h1 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Reclutamiento</h1>
+        <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+          Gestione vacantes, candidatos, estados del proceso y entrevistas.
+        </p>
+      </header>
+
+      <!-- Tabs -->
+      <div role="tablist" aria-label="Vistas de reclutamiento" class="inline-flex self-start p-1 rounded bg-surface-container border border-outline-variant gap-1">
+        <button id="tab-vacantes" role="tab" aria-selected="true" type="button" onclick="switchTab(&#39;vacantes&#39;)" class="px-4 py-2 rounded font-label text-label-lg bg-surface-container-lowest text-on-surface shadow-sm transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Vacantes</span>
+        </button>
+        <button id="tab-candidatos" role="tab" aria-selected="false" type="button" onclick="switchTab(&#39;candidatos&#39;)" class="px-4 py-2 rounded font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Candidatos</span>
+        </button>
+      </div>
+
+      <!-- TAB PANEL 1: VACANTES -->
+      <section id="panel-vacantes" role="tabpanel" aria-labelledby="tab-vacantes" class="bg-surface-container-lowest border border-outline-variant rounded-md overflow-hidden flex flex-col">
+        <!-- Toolbar -->
+        <div class="p-5 border-b border-outline-variant flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="relative w-full sm:max-w-xs">
+            <span aria-hidden="true" class="material-symbols-outlined text-title-md text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none">search</span>
+            <input type="search" id="search-vacantes" oninput="renderVacantes()" placeholder="Buscar vacante o área..." class="w-full rounded border border-outline-variant bg-surface-container-lowest pl-10 pr-3.5 py-2 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-secondary focus:ring-2 focus:ring-secondary/20 focus:outline-none">
+          </div>
+
+          <!-- COMPONENT: button-with-icon -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="openVacanteModal()" class="inline-flex items-center justify-center gap-2 bg-primary text-on-primary px-4 py-2.5 rounded font-label text-label-lg hover:bg-secondary transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            <span data-design-text-token="label-lg">Nueva vacante</span>
+          </button>
+        </div>
+
+        <!-- Table -->
+        <div class="overflow-x-auto" data-component-id="table-interactive" data-component-type="table" data-component-variant="interactive">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-surface-container-low border-b border-outline-variant">
+              <tr>
+                <th scope="col" class="px-5 py-3.5 text-on-surface-variant font-label text-label-md"><span data-design-text-token="label-md">Vacante</span></th>
+                <th scope="col" class="px-5 py-3.5 text-on-surface-variant font-label text-label-md"><span data-design-text-token="label-md">Área</span></th>
+                <th scope="col" class="px-5 py-3.5 text-on-surface-variant font-label text-label-md"><span data-design-text-token="label-md">Vacantes</span></th>
+                <th scope="col" class="px-5 py-3.5 text-on-surface-variant font-label text-label-md"><span data-design-text-token="label-md">Publicación</span></th>
+                <th scope="col" class="px-5 py-3.5 text-on-surface-variant font-label text-label-md"><span data-design-text-token="label-md">Candidatos</span></th>
+                <th scope="col" class="px-5 py-3.5 text-on-surface-variant font-label text-label-md"><span data-design-text-token="label-md">Estado</span></th>
+                <th scope="col" class="px-5 py-3.5 text-right text-on-surface-variant font-label text-label-md"><span data-design-text-token="label-md">Acciones</span></th>
+              </tr>
+            </thead>
+            <tbody id="tbody-vacantes" class="divide-y divide-outline-variant"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- TAB PANEL 2: CANDIDATOS -->
+      <section id="panel-candidatos" role="tabpanel" aria-labelledby="tab-candidatos" class="hidden bg-surface-container-lowest border border-outline-variant rounded-md overflow-hidden flex-col">
+        <!-- Toolbar -->
+        <div class="p-5 border-b border-outline-variant flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="w-full sm:max-w-xs">
+            <select id="filter-vacante" onchange="renderCandidatos()" aria-label="Filtrar por vacante" class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2 font-body text-body-md text-on-surface focus:border-secondary focus:ring-2 focus:ring-secondary/20 focus:outline-none">
+              <option value>Todas las vacantes</option>
+            </select>
+          </div>
+
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="openCandidatoModal()" class="inline-flex items-center justify-center gap-2 bg-primary text-on-primary px-4 py-2.5 rounded font-label text-label-lg hover:bg-secondary transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            <span data-design-text-token="label-lg">Registrar candidato</span>
+          </button>
+        </div>
+
+        <!-- Table -->
+        <div class="overflow-x-auto" data-component-id="table-interactive" data-component-type="table" data-component-variant="interactive">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-surface-container-low border-b border-outline-variant">
+              <tr>
+                <th scope="col" class="px-5 py-3.5 text-on-surface-variant font-label text-label-md"><span data-design-text-token="label-md">Candidato</span></th>
+                <th scope="col" class="px-5 py-3.5 text-on-surface-variant font-label text-label-md"><span data-design-text-token="label-md">Vacante</span></th>
+                <th scope="col" class="px-5 py-3.5 text-on-surface-variant font-label text-label-md"><span data-design-text-token="label-md">Aplicación</span></th>
+                <th scope="col" class="px-5 py-3.5 text-on-surface-variant font-label text-label-md"><span data-design-text-token="label-md">Entrevista</span></th>
+                <th scope="col" class="px-5 py-3.5 text-on-surface-variant font-label text-label-md"><span data-design-text-token="label-md">Estado</span></th>
+                <th scope="col" class="px-5 py-3.5 text-right text-on-surface-variant font-label text-label-md"><span data-design-text-token="label-md">Acciones</span></th>
+              </tr>
+            </thead>
+            <tbody id="tbody-candidatos" class="divide-y divide-outline-variant"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- MODAL: NUEVA / EDITAR VACANTE -->
+  <dialog id="modal-vacante" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="modal-vacante-title" class="rounded-lg bg-surface-container-lowest text-on-surface border border-outline-variant shadow-xl p-6 max-w-lg w-full backdrop:bg-on-surface/40">
+    <form id="form-vacante" onsubmit="saveVacante(event)" class="flex flex-col gap-5">
+      <header class="flex items-start justify-between gap-4">
+        <div>
+          <h2 id="modal-vacante-title" class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Nueva vacante</h2>
+          <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Complete los campos de la convocatoria.</p>
+        </div>
+        <button type="button" onclick="closeModal(&#39;modal-vacante&#39;)" aria-label="Cerrar diálogo" class="text-on-surface-variant hover:text-on-surface p-1 rounded">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </header>
+
+      <input type="hidden" id="vacante-id">
+
+      <label class="flex flex-col gap-1.5 w-full">
+        <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Título *</span>
+        <input type="text" id="vacante-titulo" required placeholder="Ej: Analista de soporte técnico" class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-secondary focus:ring-2 focus:ring-secondary/20 focus:outline-none">
+      </label>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <label class="flex flex-col gap-1.5 w-full">
+          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Área</span>
+          <select id="vacante-area" class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-secondary focus:ring-2 focus:ring-secondary/20 focus:outline-none">
+            <option value="Tecnología">Tecnología</option>
+            <option value="Ventas">Ventas</option>
+            <option value="Finanzas">Finanzas</option>
+            <option value="Operaciones">Operaciones</option>
+            <option value="Talento Humano">Talento Humano</option>
+          </select>
+        </label>
+
+        <label class="flex flex-col gap-1.5 w-full">
+          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">N° de vacantes</span>
+          <input type="number" id="vacante-cupos" min="1" value="1" required class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-secondary focus:ring-2 focus:ring-secondary/20 focus:outline-none">
+        </label>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <label class="flex flex-col gap-1.5 w-full">
+          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Fecha inicio</span>
+          <input type="date" id="vacante-inicio" value="2026-09-01" class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-secondary focus:ring-2 focus:ring-secondary/20 focus:outline-none">
+        </label>
+
+        <label class="flex flex-col gap-1.5 w-full">
+          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Fecha fin</span>
+          <input type="date" id="vacante-fin" value="2026-09-30" class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-secondary focus:ring-2 focus:ring-secondary/20 focus:outline-none">
+        </label>
+      </div>
+
+      <label class="flex flex-col gap-1.5 w-full">
+        <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Descripción y requisitos</span>
+        <textarea id="vacante-desc" rows="3" placeholder="Requisitos y responsabilidades principales..." class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-secondary focus:ring-2 focus:ring-secondary/20 focus:outline-none"></textarea>
+      </label>
+
+      <footer class="flex items-center justify-end gap-3 pt-2">
+        <button type="button" onclick="closeModal(&#39;modal-vacante&#39;)" class="px-4 py-2 rounded border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-lg hover:bg-surface-container">
+          <span data-design-text-token="label-lg">Cancelar</span>
+        </button>
+        <button type="submit" id="vacante-submit-btn" class="px-5 py-2 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-secondary">
+          <span data-design-text-token="label-lg">Crear vacante</span>
+        </button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- MODAL: REGISTRAR CANDIDATO -->
+  <dialog id="modal-candidato" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="modal-candidato-title" class="rounded-lg bg-surface-container-lowest text-on-surface border border-outline-variant shadow-xl p-6 max-w-lg w-full backdrop:bg-on-surface/40">
+    <form id="form-candidato" onsubmit="saveCandidato(event)" class="flex flex-col gap-5">
+      <header class="flex items-start justify-between gap-4">
+        <div>
+          <h2 id="modal-candidato-title" class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Registrar candidato</h2>
+          <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Asocie un aspirante a una vacante activa.</p>
+        </div>
+        <button type="button" onclick="closeModal(&#39;modal-candidato&#39;)" aria-label="Cerrar diálogo" class="text-on-surface-variant hover:text-on-surface p-1 rounded">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </header>
+
+      <label class="flex flex-col gap-1.5 w-full">
+        <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Nombre completo *</span>
+        <input type="text" id="cand-nombre" required placeholder="Ej: Mateo Ramírez" class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-secondary focus:ring-2 focus:ring-secondary/20 focus:outline-none">
+      </label>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <label class="flex flex-col gap-1.5 w-full">
+          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Correo *</span>
+          <input type="email" id="cand-correo" required placeholder="candidato@correo.com" class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-secondary focus:ring-2 focus:ring-secondary/20 focus:outline-none">
+        </label>
+
+        <label class="flex flex-col gap-1.5 w-full">
+          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Teléfono</span>
+          <input type="tel" id="cand-telefono" placeholder="300 000 0000" class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-secondary focus:ring-2 focus:ring-secondary/20 focus:outline-none">
+        </label>
+      </div>
+
+      <label class="flex flex-col gap-1.5 w-full">
+        <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Vacante *</span>
+        <select id="cand-vacante" required class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-secondary focus:ring-2 focus:ring-secondary/20 focus:outline-none"></select>
+      </label>
+
+      <footer class="flex items-center justify-end gap-3 pt-2">
+        <button type="button" onclick="closeModal(&#39;modal-candidato&#39;)" class="px-4 py-2 rounded border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-lg hover:bg-surface-container">
+          <span data-design-text-token="label-lg">Cancelar</span>
+        </button>
+        <button type="submit" class="px-5 py-2 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-secondary">
+          <span data-design-text-token="label-lg">Registrar</span>
+        </button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- MODAL: AGENDAR ENTREVISTA -->
+  <dialog id="modal-entrevista" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="modal-entrevista-title" class="rounded-lg bg-surface-container-lowest text-on-surface border border-outline-variant shadow-xl p-6 max-w-md w-full backdrop:bg-on-surface/40">
+    <form onsubmit="saveEntrevista(event)" class="flex flex-col gap-5">
+      <header class="flex items-start justify-between gap-4">
+        <div>
+          <h2 id="modal-entrevista-title" class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Programar entrevista</h2>
+          <p id="entrevista-cand-label" class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm"></p>
+        </div>
+        <button type="button" onclick="closeModal(&#39;modal-entrevista&#39;)" aria-label="Cerrar diálogo" class="text-on-surface-variant hover:text-on-surface p-1 rounded">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </header>
+
+      <input type="hidden" id="entrevista-cand-id">
+
+      <label class="flex flex-col gap-1.5 w-full">
+        <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Fecha y hora *</span>
+        <input type="datetime-local" id="entrevista-fecha" required value="2026-09-15T10:00" class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-secondary focus:ring-2 focus:ring-secondary/20 focus:outline-none">
+      </label>
+
+      <footer class="flex items-center justify-end gap-3 pt-2">
+        <button type="button" onclick="closeModal(&#39;modal-entrevista&#39;)" class="px-4 py-2 rounded border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-lg hover:bg-surface-container">
+          <span data-design-text-token="label-lg">Cancelar</span>
+        </button>
+        <button type="submit" class="px-5 py-2 rounded bg-primary text-on-primary font-label text-label-lg hover:bg-secondary">
+          <span data-design-text-token="label-lg">Guardar entrevista</span>
+        </button>
+      </footer>
+    </form>
+  </dialog>
+
+  <script src="../js/reclutamiento.js"></script>
+
+
+</body></html>
